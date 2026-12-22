@@ -1,0 +1,25 @@
+{
+  "advancements.galosphere.lumiere_compost.description": "Create Glowstone Dust by Composting with a Citrine Shard",
+  "advancements.galosphere.lumiere_compost.title": "Fragility of Light",
+  "block.galosphere.chiseled_lumiere": "Chiseled Citrine",
+  "block.galosphere.glinted_lumiere_cluster": "Glinted Citrine Cluster",
+  "block.galosphere.lumiere_block": "Citrine Block",
+  "block.galosphere.lumiere_brick_slab": "Citrine Brick Slab",
+  "block.galosphere.lumiere_brick_stairs": "Citrine Brick Stairs",
+  "block.galosphere.lumiere_bricks": "Citrine Bricks",
+  "block.galosphere.lumiere_cluster": "Citrine Cluster",
+  "block.galosphere.lumiere_composter": "Citrine Composter",
+  "block.galosphere.lumiere_lamp": "Citrine Lamp",
+  "block.galosphere.lumiere_slab": "Citrine Slab",
+  "block.galosphere.lumiere_stairs": "Citrine Stairs",
+  "block.galosphere.smooth_lumiere": "Smooth Citrine",
+  "block.galosphere.smooth_lumiere_slab": "Smooth Citrine Slab",
+  "block.galosphere.smooth_lumiere_stairs": "Smooth Citrine Stairs",
+  "item.galosphere.lumiere_shard": "Citrine Shard",
+  "subtitles.block.lumiere.compost": "Composter filled with Citrine Shard",
+  "item.galosphere.monstrometer.description": "Insert Citrine Shard",
+  "trim_material.galosphere.lumiere": "Citrine Material"
+
+
+
+}

@@ -1,0 +1,13 @@
+{
+  "itemGroup.galosubterrous": "Example Mod Tab",
+  "block.galosubterrous.example_block": "Example Block",
+  "item.galosubterrous.example_item": "Example Item",
+
+  "galosubterrous.configuration.title": "Galo-Subterrous Configs",
+  "galosubterrous.configuration.section.galosubterrous.common.toml": "Galo-Subterrous Configs",
+  "galosubterrous.configuration.section.galosubterrous.common.toml.title": "Galo-Subterrous Configs",
+  "galosubterrous.configuration.items": "Item List",
+  "galosubterrous.configuration.logDirtBlock": "Log Dirt Block",
+  "galosubterrous.configuration.magicNumberIntroduction": "Magic Number Text",
+  "galosubterrous.configuration.magicNumber": "Magic Number"
+}

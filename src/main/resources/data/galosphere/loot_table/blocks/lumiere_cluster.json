@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "galosphere:blocks/lumiere_cluster",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "galosphere:lumiere_cluster"
+        }
+      ]
+    }
+  ]
+}

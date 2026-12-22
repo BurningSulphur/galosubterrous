@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "name": "main",
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "conditions": [
+                {
+                  "predicate": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "minecraft:silk_touch",
+                          "levels": {
+                            "min": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "condition": "minecraft:match_tool"
+                }
+              ],
+              "name": "subterrous:citrine_cluster",
+              "type": "minecraft:item"
+            },
+            {
+              "type": "minecraft:alternatives",
+              "children": [
+                {
+                  "conditions": [
+                    {
+                      "predicate": {
+                        "items": "#minecraft:cluster_max_harvestables"
+                      },
+                      "condition": "minecraft:match_tool"
+                    }
+                  ],
+                  "functions": [
+                    {
+                      "count": 4.0,
+                      "add": false,
+                      "function": "minecraft:set_count"
+                    },
+                    {
+                      "enchantment": "minecraft:fortune",
+                      "formula": "minecraft:ore_drops",
+                      "function": "minecraft:apply_bonus"
+                    }
+                  ],
+                  "name": "galosphere:lumiere_shard",
+                  "type": "minecraft:item"
+                },
+                {
+                  "functions": [
+                    {
+                      "count": 2.0,
+                      "add": false,
+                      "function": "minecraft:set_count"
+                    },
+                    {
+                      "function": "minecraft:explosion_decay"
+                    }
+                  ],
+                  "name": "galosphere:lumiere_shard",
+                  "type": "minecraft:item"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
